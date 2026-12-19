@@ -57,6 +57,7 @@ if not tickers:
     st.stop()
 
 raw_df = fetch_metrics(tickers)
+st.dataframe(raw_df, use-container_width=True, hide_index=True)
 filtered_df = raw_df.dropna(subset=["Price ($)", "Trailing EPS ($)", "Trailing P/E", "Debt / Equity (%)", "Rev Growth (%)"]).copy()
 filtered_df = filtered_df[
     (filtered_df["Trailing P/E"] <= max_pe)
