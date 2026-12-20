@@ -111,4 +111,3 @@ with tab3:
     - **Why cap projected growth in code?** Extrapolating high recent revenue growth straight-line over several years often overstates sustainable expansion.
     - **Key limitations to note:** `yfinance` pulls snapshot fundamentals that can lag filings or vary across sectors. Pair this screener with a company's 10-K, cash flow statement, and peer group.
     """)
-Manage 8 of 8 companies")
